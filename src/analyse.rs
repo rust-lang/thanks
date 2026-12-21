@@ -303,10 +303,12 @@ trait ToAuthor {
 
 impl ToAuthor for Author {
     fn from_sig(sig: git2::Signature<'_>) -> Author {
-        let name = sig.name().unwrap_or_else(|| panic!("no name for {}", sig));
+        let name = sig
+            .name()
+            .unwrap_or_else(|err| panic!("no name for {}: {err}", sig));
         let email = sig
             .email()
-            .unwrap_or_else(|| panic!("no email for {}", sig));
+            .unwrap_or_else(|err| panic!("no email for {}: {err}", sig));
 
         Author::new(name.to_string(), email.to_string())
     }
@@ -406,7 +408,9 @@ pub fn build_author_map(
 ///
 /// Rolloup commits are those whose commit messages start with "Rollup merge of #"
 fn is_rollup_commit(commit: &Commit) -> bool {
-    let summary = commit.summary().unwrap_or("");
+    let Ok(Some(summary)) = commit.summary() else {
+        return false;
+    };
     summary.starts_with("Rollup merge of #")
 }
 
@@ -416,7 +420,7 @@ fn is_rollup_commit(commit: &Commit) -> bool {
 /// `Co-authored-by: ` followed by a name and then an email enclosed in `<>`.
 fn commit_coauthors(commit: &Commit) -> Vec<Author> {
     let mut coauthors = vec![];
-    if let Some(msg) = commit.message_raw() {
+    if let Ok(msg) = commit.message_raw() {
         static RE: LazyLock<Regex> = LazyLock::new(|| {
             RegexBuilder::new(r"^Co-authored-by: (?P<name>.*) <(?P<email>.*)>")
                 .case_insensitive(true)
