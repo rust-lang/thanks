@@ -1,5 +1,4 @@
-use crate::config::Config;
-use git2::{Commit, Oid, Repository};
+use git2::{Commit, Config, Oid, Repository};
 use mailmap::Mailmap;
 use semver::Version;
 use std::collections::{HashMap, HashSet};
@@ -180,7 +179,7 @@ pub fn get_submodules(
     at: &Commit,
 ) -> Result<Vec<Submodule>, Box<dyn std::error::Error>> {
     let submodule_cfg = modules_file(repo, at)?;
-    let submodule_cfg = Config::parse(&submodule_cfg)?;
+    let submodule_cfg = Config::create_from_str(&submodule_cfg)?;
     let mut path_to_url = HashMap::new();
     let entries = submodule_cfg.entries(None)?;
     entries.for_each(|entry| {

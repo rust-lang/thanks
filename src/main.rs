@@ -10,7 +10,6 @@ use std::time::Instant;
 use unicase::UniCase;
 
 mod analyse;
-mod config;
 mod error;
 mod git;
 mod projects;

@@ -9,7 +9,6 @@ clap = { version = "4", features = ["derive"] }
 git2 = "0.22"
 serde = { version = "1", features = ["derive"] }
 semver = "1"
-tempfile = "3"
 handlebars = { version = "4.1.1", features = ["dir_source"] }
 walkdir = "2"
 regex = "1.5.5"
