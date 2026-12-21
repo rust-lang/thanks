@@ -183,15 +183,14 @@ pub fn get_submodules(
     let submodule_cfg = Config::parse(&submodule_cfg)?;
     let mut path_to_url = HashMap::new();
     let entries = submodule_cfg.entries(None)?;
-    for entry in &entries {
-        let entry = entry?;
+    entries.for_each(|entry| {
         let name = entry.name().unwrap();
         if name.ends_with(".path") {
             let url = name.replace(".path", ".url");
             let url = submodule_cfg.get_string(&url).unwrap();
             path_to_url.insert(entry.value().unwrap().to_owned(), url);
         }
-    }
+    })?;
     let mut submodules = Vec::new();
     let tree = at.tree()?;
     for (path, url) in &path_to_url {

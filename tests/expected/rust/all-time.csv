@@ -504,13 +504,13 @@
 498,Stepan Koltsov,stepan.koltsov@gmail.com,61
 498,Sunjay Varma,varma.sunjay@gmail.com,61
 498,Walnut,39544927+Walnut356@users.noreply.github.com,61
-498,mejrs,,61
-508,Florian Hartwig,florian.j.hartwig@gmail.com,60
-508,Gareth Daniel Smith,garethdanielsmith@gmail.com,60
-508,NODA Kai,nodakai@gmail.com,60
-508,Sebastian Dröge,sebastian@centricular.com,60
-508,Tom Tromey,tom@tromey.com,60
-508,nham,hamann.nick@gmail.com,60
+507,Florian Hartwig,florian.j.hartwig@gmail.com,60
+507,Gareth Daniel Smith,garethdanielsmith@gmail.com,60
+507,NODA Kai,nodakai@gmail.com,60
+507,Sebastian Dröge,sebastian@centricular.com,60
+507,Tom Tromey,tom@tromey.com,60
+507,mejrs,,60
+507,nham,hamann.nick@gmail.com,60
 514,Albin Hedman,albin9604@gmail.com,59
 514,Behnam Esfahbod,behnam@zwnj.org,59
 514,Benjamin Herr,ben@0x539.de,59
@@ -1646,7 +1646,7 @@
 1607,Gijs Burghoorn,me@gburghoorn.com,12
 1607,Guillem Nieto,gnieto.talo@gmail.com,12
 1607,Gus Caplan,me@gus.host,12
-1607,HTGAzureX1212,39023054+HTGAzureX1212@users.noreply.github.com,12
+1607,HTGAzureX1212.,39023054+HTGAzureX1212@users.noreply.github.com,12
 1607,Hosssein,hossein.assaran@gmail.com,12
 1607,James Duley,james.duley@arm.com,12
 1607,James Leitch,rickvanprim@gmail.com,12
@@ -4198,7 +4198,7 @@
 3835,Kcang-gna,kcang_gna@163.com,3
 3835,Ken Tossell,ken@tossell.net,3
 3835,Kevin Ji,1146876+kevinji@users.noreply.github.com,3
-3835,Kevin K,xkeviota@gmail.com,3
+3835,Kevin K.,xkeviota@gmail.com,3
 3835,Kevin Valerio,kvalerio@protonmail.com,3
 3835,Kevyn Grasso,kevgrasso@gmail.com,3
 3835,Khem Raj,raj.khem@gmail.com,3
@@ -4252,7 +4252,7 @@
 3835,Martin Geisler,mgeisler@google.com,3
 3835,Martin Glagla,martingl@gmx.de,3
 3835,Martin Kröning,m.kroening@hotmail.de,3
-3835,Martin Ombura Jr,8682597+martinomburajr@users.noreply.github.com,3
+3835,Martin Ombura Jr.,8682597+martinomburajr@users.noreply.github.com,3
 3835,Marwan Al Jubeh,jubeh@google.com,3
 3835,Mason Remaley,MasonRemaley@users.noreply.github.com,3
 3835,Mathis Bottinelli,mathis.bottinelli@student-cs.fr,3
@@ -5000,7 +5000,7 @@
 4678,Dan Glastonbury,dan.glastonbury@gmail.com,2
 4678,Dan Mezhiborsky,danielmarkm@gmail.com,2
 4678,Dan Vail,danielhvail@live.com,2
-4678,Dan W,1danwade@gmail.com,2
+4678,Dan W.,1danwade@gmail.com,2
 4678,Dan Yang,dsyang@fb.com,2
 4678,Dan Zwell,devel@zwell.net,2
 4678,Dane Harrigan,72265290+dane@users.noreply.github.com,2
@@ -5959,7 +5959,7 @@
 4678,Travis Watkins,amaranth@ubuntu.com,2
 4678,Trevor Reiff,trevorreiff@gmail.com,2
 4678,Tri Vo,trong@google.com,2
-4678,Tristan F,LeoDog896@hotmail.com,2
+4678,Tristan F.,LeoDog896@hotmail.com,2
 4678,Tropical,42101043+tropicaaal@users.noreply.github.com,2
 4678,TumoiYorozu,TumoiYorozu@gmail.com,2
 4678,Turtel216,papadimitrios216@gmail.com,2
@@ -6009,7 +6009,7 @@
 4678,William Woodruff,william@trailofbits.com,2
 4678,William Woodruff,william@yossarian.net,2
 4678,Wim Hueskes,rust@wimhueskes.eu,2
-4678,Winston H,56998716+winstxnhdw@users.noreply.github.com,2
+4678,Winston H.,56998716+winstxnhdw@users.noreply.github.com,2
 4678,Wojciech Kordalski,wkordalski@pm.me,2
 4678,Wonko,wonko@hanstool.org,2
 4678,Wouter,wou.buc@gmail.com,2
@@ -6388,6 +6388,7 @@
 4678,🍌Shawn,m18824909883@163.com,2
 6389,+merlan #flirora,flirora@flirora.xyz,1
 6389,+merlan #flirora,uruwi@protonmail.com,1
+6389,.,.,1
 6389,0x0G,0x0G@users.noreply.github.com,1
 6389,0x1793d1,2362128+0x1793d1@users.noreply.github.com,1
 6389,0x79de,0x79de@gmail.com,1
@@ -6908,7 +6909,7 @@
 6389,Carlos Galarza,carloslfu@gmail.com,1
 6389,Carlos Precioso,github@precioso.design,1
 6389,Carolyn Zech,cmzech@amazon.com,1
-6389,Carson M,carson@pyke.io,1
+6389,Carson M.,carson@pyke.io,1
 6389,Carson Rajcan,carajcan@gmail.com,1
 6389,Carson Rajcan,crajcan@enova.com,1
 6389,CarsonV,carsonv22@gmail.com,1
@@ -7661,7 +7662,7 @@
 6389,IngridMorstrad,ashwin91+git@gmail.com,1
 6389,Ingu Kang,i@igk.me,1
 6389,Inteon,42113979+inteon@users.noreply.github.com,1
-6389,Irving A.J. Rivas Z,axel.rivas@gmail.com,1
+6389,Irving A.J. Rivas Z.,axel.rivas@gmail.com,1
 6389,Isaac Aggrey,isaac.aggrey@gmail.com,1
 6389,Isaac Chen,79286236+ijchen@users.noreply.github.com,1
 6389,Isaac Cloos,cloosisaac@gmail.com,1
@@ -8323,7 +8324,7 @@
 6389,Mateusz Gacek,mgacek8@users.noreply.github.com,1
 6389,Mateusz Maćkowski,m4tx@m4tx.pl,1
 6389,Matheus,cardosaum@pm.me,1
-6389,Matheus L. P,contact@matheuslp.com,1
+6389,Matheus L. P.,contact@matheuslp.com,1
 6389,Matheus Z Marchiore,marchiore.matheus@gmail.com,1
 6389,Mathias Svensson,idolf@pwnies.dk,1
 6389,Mathieu Poumeyrol,kali@fotonauts.com,1
@@ -9857,7 +9858,7 @@
 6389,frobiac,frobiac@gmail.com,1
 6389,frogtile,87414805+frogtile@users.noreply.github.com,1
 6389,ftt,eittaf@outlook.com,1
-6389,fudancoder,fudancoder@icloud.com,1
+6389,fudancoder,fudancoder@icloud.com.,1
 6389,fuder.eth,vtljgrinkiv@gmail.com,1
 6389,futreall,86553580+futreall@users.noreply.github.com,1
 6389,future-highway,113635015+future-highway@users.noreply.github.com,1

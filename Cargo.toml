@@ -6,7 +6,7 @@ edition = "2024"
 
 [dependencies]
 clap = { version = "4", features = ["derive"] }
-git2 = "0.13"
+git2 = "0.22"
 serde = { version = "1", features = ["derive"] }
 semver = "1"
 tempfile = "3"
